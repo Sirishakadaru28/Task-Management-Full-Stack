@@ -1,1 +1,2 @@
 ﻿Login using Google account
+﻿Login using username
