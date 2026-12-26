@@ -1,1 +1,1 @@
-﻿Login functionality implemented
+﻿Login using mobile number
