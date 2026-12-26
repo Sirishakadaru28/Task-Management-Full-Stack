@@ -1,1 +1,1 @@
-﻿Login using mobile number
+﻿Login using Google account
